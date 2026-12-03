@@ -1,20 +1,25 @@
 # Storybook react-i18next addon
 
+[![npm version](https://img.shields.io/npm/v/storybook-react-i18next)](https://www.npmjs.com/package/storybook-react-i18next) [![npm downloads](https://img.shields.io/npm/dm/storybook-react-i18next)](https://www.npmjs.com/package/storybook-react-i18next) [![license](https://img.shields.io/npm/l/storybook-react-i18next)](https://github.com/stevensacks/storybook-react-i18next/blob/main/LICENSE)
+
 Easy react-i18next Storybook integration.
 
-Required Peer Dependencies:
-* Version 10.x - storybook - `^10.0.0`
-* Version 4.x - storybook - `^9.0.0`
-* Version 3.x - storybook - `^8.0.0`
-
-* i18next - `^27.0.1`
-* i18next-browser-languagedetector - `^7.0.0 || ^8.0.0`
-* i18next-http-backend: `^2.0.0 || ^3.0.0 || ^4.0.0`
-* react-i18next - `^18.0.0`
-
-This version requires Node.js 22 or later, i18next 27.0.1 or later, react-i18next 18 or later and React 18 or later. For older versions of i18next and react-i18next, use version 10.x.
-
 This Storybook addon assumes your project is already set up with [i18next](https://www.i18next.com/overview/getting-started) and [react-i18next](https://react.i18next.com/getting-started), with all the required packages installed, and that it is properly configured and working.
+
+## Versions
+
+The major version of this addon matches the major version of Storybook: use 11.x with Storybook 11, 10.x with Storybook 10, and so on.
+
+Version 11.x also requires:
+
+- Node.js 22 or later
+- React 18 or later
+- i18next `^27.0.1`
+- react-i18next `^18.0.0`
+- i18next-browser-languagedetector `^7.0.0 || ^8.0.0`
+- i18next-http-backend `^2.0.0 || ^3.0.0 || ^4.0.0`
+
+For older versions of i18next or react-i18next, use version 10.x.
 
 ## Installation
 
