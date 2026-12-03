@@ -55,12 +55,12 @@
         "test": "echo \"Error: no test specified\" && exit 1"
     },
     "dependencies": {
-        "storybook-i18n": "11.0.0-next.3"
+        "storybook-i18n": "^11.0.0"
     },
     "devDependencies": {
         "@eslint/js": "^9.39.5",
-        "@storybook/addon-docs": "next",
-        "@storybook/react-vite": "next",
+        "@storybook/addon-docs": "^11.0.1",
+        "@storybook/react-vite": "^11.0.1",
         "@types/node": "^22.12.0",
         "@types/react": "^18.2.65",
         "@types/react-dom": "^18.2.21",
@@ -71,7 +71,7 @@
         "eslint-config-prettier": "^10.1.8",
         "eslint-plugin-prettier": "5.5.6",
         "eslint-plugin-react": "^7.37.5",
-        "eslint-plugin-storybook": "next",
+        "eslint-plugin-storybook": "^11.0.1",
         "i18next": "27.1.1",
         "i18next-browser-languagedetector": "8.3.0",
         "i18next-http-backend": "4.0.10",
@@ -81,7 +81,7 @@
         "react": "^18.2.0",
         "react-dom": "^18.2.0",
         "react-i18next": "18.0.1",
-        "storybook": "next",
+        "storybook": "^11.0.1",
         "ts-dedent": "^2.3.0",
         "tsup": "8.5.1",
         "typescript": "^5.8.3",
