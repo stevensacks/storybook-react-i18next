@@ -1,3 +1,23 @@
+# v11.0.0 (Thu Dec 03 2026)
+
+#### 💥 Breaking Change
+
+- feat!: require i18next 27 and react-i18next 18 (Node 22+) [#50](https://github.com/stevensacks/storybook-react-i18next/pull/50) ([@Puppo](https://github.com/Puppo) [@stevensacks](https://github.com/stevensacks))
+- feat!: bump major version for Storybook 11 peer dependency support [#46](https://github.com/stevensacks/storybook-react-i18next/pull/46) ([@stevensacks](https://github.com/stevensacks))
+
+#### 🐛 Bug Fix
+
+- fix: restore i18next ^27.0.1 / react-i18next ^18 peer ranges for 11.x [#54](https://github.com/stevensacks/storybook-react-i18next/pull/54) ([@stevensacks](https://github.com/stevensacks))
+- chore: merge main into next [#53](https://github.com/stevensacks/storybook-react-i18next/pull/53) ([@Puppo](https://github.com/Puppo) [@stevensacks](https://github.com/stevensacks))
+- chore: depend on stable Storybook 11 [#51](https://github.com/stevensacks/storybook-react-i18next/pull/51) ([@stevensacks](https://github.com/stevensacks))
+
+#### Authors: 2
+
+- Luca Del Puppo ([@Puppo](https://github.com/Puppo))
+- Steven Sacks ([@stevensacks](https://github.com/stevensacks))
+
+---
+
 # v10.1.5 (Fri Nov 20 2026)
 
 #### 🐛 Bug Fix
